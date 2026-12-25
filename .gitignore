@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+creditwise.db
+*.sqlite3
+.streamlit/secrets.toml
+.DS_Store
